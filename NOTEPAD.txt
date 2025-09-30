@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LearnGreen — Environmental Education</title>
+  <meta name="description" content="LearnGreen — free educational resources, practical actions, and a beginner’s quiz to learn about climate change, biodiversity, pollution, and solutions." />
+  <meta name="theme-color" content="#0b6b4f" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="LearnGreen — Environmental Education" />
+  <meta property="og:description" content="Free resources and actions to help people learn and act for the environment." />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=LearnGreen" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:,">
+  <style>
+    /* Basic Reset */
+    *,*::before,*::after{box-sizing:border-box}
+    html{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;line-height:1.45;color:#083;scroll-behavior:smooth}
+    body{margin:0;background:linear-gradient(180deg,#f7fff6 0%, #ffffff 100%);color:#052017}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;height:auto;display:block}
+
+    /* Container */
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#0b6b4f,#7dd3b3);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px;box-shadow:0 4px 12px rgba(11,107,79,.12)}
+    nav{display:flex;gap:16px;align-items:center}
+    .nav-link{padding:8px 10px;border-radius:8px;transition:background .15s}
+    .nav-link:hover{background:rgba(11,107,79,.06)}
+    .cta{background:#0b6b4f;color:white;padding:8px 12px;border-radius:10px;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:28px 0}
+    .hero h1{font-size:clamp(1.6rem,3.6vw,2.4rem);margin:0 0 12px 0}
+    .hero p.lead{margin:0 0 18px;color:#255c49}
+    .hero .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .card{background:linear-gradient(180deg,#fff,#f2fff6);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(7,41,29,.06)}
+    .hero-illustration{border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(7,41,29,.06)}
+
+    /* Sections */
+    section{padding:28px 0;border-top:1px solid rgba(7,41,29,.03)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .issue{padding:16px;border-radius:10px;background:#fff;border-left:6px solid #7dd3b3}
+    .issue h3{margin:0 0 8px 0}
+    .actions-list{display:flex;flex-direction:column;gap:8px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:#0b6b4f;color:#fff;font-weight:600}
+
+    /* Quiz */
+    .quiz{display:flex;flex-direction:column;gap:12px}
+    .quiz button{padding:10px 12px;border-radius:10px;border:1px solid rgba(7,41,29,.08);background:#fff;text-align:left}
+    .result{padding:12px;border-radius:10px;background:linear-gradient(180deg,#f0fff4,#fff);border:1px solid rgba(7,41,29,.04)}
+
+    /* Footer */
+    footer{padding:24px 0;color:#164;display:flex;flex-direction:column;gap:12px}
+    .socials{display:flex;gap:10px;align-items:center}
+    .small{font-size:.9rem;color:#3b6b5b}
+
+    /* Responsive */
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr; text-align:center}
+      nav{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header aria-label="Site header">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">LG</div>
+        <div>
+          <div style="font-weight:700">LearnGreen</div>
+          <div class="small">Understand — Act — Share</div>
+        </div>
+      </div>
+      <nav aria-label="Primary">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#issues">Issues</a>
+        <a class="nav-link" href="#actions">What You Can Do</a>
+        <a class="nav-link" href="#quiz">Quiz</a>
+        <a class="cta" href="#resources">Resources</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <h1 id="hero-title">Learn about the environment — then take action</h1>
+          <p class="lead">Simple, science-based explanations of climate change, biodiversity loss, pollution and practical steps you can take at home and in your community.</p>
+          <div class="actions">
+            <a class="btn" href="#quiz">Take the quick quiz</a>
+            <a class="card" href="#actions" style="text-decoration:none">Practical actions →</a>
+          </div>
+          <p class="small" style="margin-top:12px">A free educational resource for classrooms, clubs, and curious people.</p>
+        </div>
+
+        <div class="hero-illustration card" aria-hidden="true">
+          <img src="https://via.placeholder.com/420x300.png?text=Green+Planet" alt="Illustration: green planet with plants">
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About LearnGreen</h2>
+        <p>LearnGreen is a compact educational site designed to explain major environmental challenges in plain language, provide evidence-based actions individuals and schools can take, and point to trusted resources for further learning.</p>
+      </section>
+
+      <!-- ISSUES -->
+      <section id="issues" aria-labelledby="issues-title">
+        <h2 id="issues-title">Key environmental issues</h2>
+        <div class="grid" role="list">
+          <article class="issue" role="listitem" aria-labelledby="iss-1">
+            <h3 id="iss-1">Climate Change</h3>
+            <p>Long-term warming driven by greenhouse gas emissions — affects weather, sea levels, and ecosystems.</p>
+            <div class="small">Learn: greenhouse effect, carbon cycle, tipping points.</div>
+          </article>
+
+          <article class="issue" role="listitem" aria-labelledby="iss-2">
+            <h3 id="iss-2">Biodiversity Loss</h3>
+            <p>Species decline due to habitat loss, overexploitation, invasive species, and climate change.</p>
+            <div class="small">Learn: ecosystem services, conservation strategies.</div>
+          </article>
+
+          <article class="issue" role="listitem" aria-labelledby="iss-3">
+            <h3 id="iss-3">Pollution</h3>
+            <p>Air, water, soil contamination harms health and ecosystems — includes plastics, chemicals, and particulates.</p>
+            <div class="small">Learn: pollution sources, effects, reduction strategies.</div>
+          </article>
+
+          <article class="issue" role="listitem" aria-labelledby="iss-4">
+            <h3 id="iss-4">Resource Use & Waste</h3>
+            <p>Overconsumption and inefficient use of materials increases waste and energy demand.</p>
+            <div class="small">Learn: circular economy, reduce & reuse concepts.</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ACTIONS -->
+      <section id="actions" aria-labelledby="actions-title">
+        <h2 id="actions-title">What you can do — easy actions</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>At Home</h3>
+            <ul class="actions-list">
+              <li>Reduce energy use: LED bulbs, smart thermostats, unplug electronics.</li>
+              <li>Waste less: compost food scraps, recycle properly, avoid single-use plastics.</li>
+              <li>Eat a bit more plant-based meals and reduce food waste.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>At School or Work</h3>
+            <ul class="actions-list">
+              <li>Start a green club or sustainability challenge.</li>
+              <li>Organize a campus clean-up or native planting day.</li>
+              <li>Advocate for energy audits and greener procurement.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>In Your Community</h3>
+            <ul class="actions-list">
+              <li>Volunteer with local conservation groups.</li>
+              <li>Support policies that reduce emissions and protect nature.</li>
+              <li>Share reliable resources and help others learn.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUIZ -->
+      <section id="quiz" aria-labelledby="quiz-title">
+        <h2 id="quiz-title">Quick quiz — test what you know</h2>
+        <div class="card quiz" aria-live="polite">
+          <div id="question">Loading quiz…</div>
+          <div id="choices"></div>
+          <div id="feedback" class="result" hidden></div>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <button id="next" class="btn" hidden>Next</button>
+            <button id="restart" class="card" hidden>Restart</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESOURCES -->
+      <section id="resources" aria-labelledby="resources-title">
+        <h2 id="resources-title">Resources & Further Reading</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Beginner Guides</h3>
+            <p>Short explainers: climate basics, biodiversity, plastic pollution — ideal for classrooms.</p>
+            <a class="small" href="#" rel="noopener">Download printable PDF</a>
+          </div>
+          <div class="card">
+            <h3>Teaching Materials</h3>
+            <p>Lesson plans, activity sheets, and slide decks for teachers and educators.</p>
+            <a class="small" href="#" rel="noopener">View materials</a>
+          </div>
+          <div class="card">
+            <h3>Local Action</h3>
+            <p>Find groups, volunteer days, and local advocacy info to get involved.</p>
+            <a class="small" href="#" rel="noopener">Find groups near you</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact & Contribute</h2>
+        <p>If you'd like to contribute content, suggest resources, or collaborate, send a message.</p>
+        <form id="contact-form" class="card" aria-label="Contact form">
+          <label for="name">Name</label><br>
+          <input id="name" name="name" required style="width:100%;padding:8px;border-radius:8px;border:1px solid #e6f3ec;margin:8px 0"><br>
+          <label for="email">Email</label><br>
+          <input id="email" type="email" name="email" required style="width:100%;padding:8px;border-radius:8px;border:1px solid #e6f3ec;margin:8px 0"><br>
+          <label for="message">Message</label><br>
+          <textarea id="message" name="message" rows="4" style="width:100%;padding:8px;border-radius:8px;border:1px solid #e6f3ec;margin:8px 0"></textarea><br>
+          <button type="submit" class="btn">Send message</button>
+          <div id="form-status" class="small" style="margin-top:8px" aria-live="polite"></div>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+        <div>
+          <strong>LearnGreen</strong>
+          <div class="small">Education for a healthier planet</div>
+        </div>
+        <div class="socials" aria-hidden="true">
+          <a href="#" title="Twitter" style="color:#1da1f2">Twitter</a>
+          <a href="#" title="Instagram" style="color:#c13584">Instagram</a>
+          <a href="#" title="Email">Email</a>
+        </div>
+      </div>
+      <div class="small">© <span id="year"></span> LearnGreen — content for educational use. Not a substitute for professional advice.</div>
+    </footer>
+  </div>
+
+  <script>
+    // Accessibility: set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple client-side quiz (educational)
+    const quizData = [
+      {
+        q: "Which gas is the primary driver of recent global warming?",
+        choices: ["Oxygen (O₂)", "Carbon dioxide (CO₂)", "Nitrogen (N₂)", "Argon (Ar)"],
+        a: 1,
+        explain: "CO₂ (carbon dioxide) is the primary greenhouse gas produced by fossil fuel combustion and deforestation."
+      },
+      {
+        q: "What does 'biodiversity' refer to?",
+        choices: ["Number of ecosystems only","Variety of life: genes, species, ecosystems","Only animal species","Only plants"],
+        a: 1,
+        explain: "Biodiversity includes genetic diversity, species diversity, and ecosystem diversity."
+      },
+      {
+        q: "Which of these is an example of a personal action that reduces climate impact?",
+        choices: ["Eating more processed food","Switching from incandescent to LED bulbs","Using more single-use plastic","Leaving lights on all day"],
+        a: 1,
+        explain: "Switching to energy-efficient LEDs reduces electricity use and associated emissions."
+      }
+    ];
+    let qi=0, score=0;
+    const qEl=document.getElementById('question');
+    const cEl=document.getElementById('choices');
+    const fEl=document.getElementById('feedback');
+    const nextBtn=document.getElementById('next');
+    const restartBtn=document.getElementById('restart');
+
+    function renderQuestion(){
+      fEl.hidden = true;
+      nextBtn.hidden = true;
+      restartBtn.hidden = true;
+      const item = quizData[qi];
+      qEl.innerHTML = '<strong>Q' + (qi+1) + '.</strong> ' + item.q;
+      cEl.innerHTML = '';
+      item.choices.forEach((ch, idx)=>{
+        const b = document.createElement('button');
+        b.type='button';
+        b.className = 'card';
+        b.textContent = ch;
+        b.addEventListener('click', ()=>{
+          const correct = idx === item.a;
+          if(correct){ score++; }
+          fEl.hidden=false;
+          fEl.innerHTML = '<strong>' + (correct ? 'Correct!' : 'Not quite') + '</strong><div style="margin-top:6px">' + item.explain + '</div>';
+          // show next or finish
+          if(qi < quizData.length-1){
+            nextBtn.hidden = false;
+          } else {
+            restartBtn.hidden = false;
+            fEl.innerHTML += '<div style="margin-top:8px;font-weight:600">Final score: ' + score + ' / ' + quizData.length + '</div>';
+          }
+          // disable remaining choices visually
+          Array.from(cEl.children).forEach(btn => btn.disabled = true);
+        });
+        cEl.appendChild(b);
+      });
+    }
+
+    nextBtn.addEventListener('click', ()=>{
+      qi++;
+      renderQuestion();
+    });
+    restartBtn.addEventListener('click', ()=>{
+      qi=0;score=0;renderQuestion();
+    });
+
+    renderQuestion();
+
+    // Simple form handler (demo only)
+    document.getElementById('contact-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      const status = document.getElementById('form-status');
+      // In real deployment, wire this to a server or use a form service like Formspree
+      status.textContent = 'Thanks! Your message has been recorded locally (demo). To receive it, connect a backend or an email provider.';
+      this.reset();
+    });
+
+    // Keyboard shortcut: press / to focus search-like quick action (example)
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === '/'){
+        e.preventDefault();
+        document.getElementById('quiz').scrollIntoView({behavior:'smooth'});
+      }
+    });
+  </script>
+</body>
+</html>
